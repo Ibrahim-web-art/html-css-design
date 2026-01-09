@@ -1,0 +1,105 @@
+header{
+  background-color: white;
+  display: flex;
+  
+}
+header img{
+  width: 50px;
+  height: 50px;
+}
+ul li{
+
+  padding: 5px 10px;
+}
+ul li a{
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+}
+#signin{
+  background-color: rgb(22, 120, 185);
+  padding: 8px 20px;
+  border-radius: 5px;
+  color: white;
+}
+nav{
+  display: flex;
+  width:90%;
+  justify-content: space-between;
+}
+div ul li{
+    display: inline-block;
+  }
+#right{
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    margin-left: 20px;
+  
+}
+input{
+  height: 20px;
+  margin-top: 20px;
+  border-radius: 5px;
+  border: 1px solid rgb(41, 35, 35);
+}
+#body{
+  background-color: rgb(51, 1, 1);
+  padding: 50px;
+  display: flex;
+}
+#content{
+  background-color:inherit;
+  color: white;
+  padding-left: 50px;
+}
+#content h1{
+  font-size: 50px;
+  font-weight: bold;
+  padding-top: -10px;
+}
+#content p{
+  font-size: 20px;
+}
+#content button img{
+  width: 20px;
+  height: 20px;
+}
+#box{
+  background-color: white;
+  margin-left: 50px;
+  border-radius: 10px;
+  width: 500px;
+  height: 300px;
+}
+#body img{
+  width: 50px;
+  height: 50px;
+}
+#span{
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+}
+#top{
+  display: flex;
+}
+#body #content button{
+  background-color: rgb(63, 109, 236);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 10px;
+  cursor: pointer;
+  height: 20px;
+  display: flex;
+}
+#body #content button img{
+  
+}
+#body #content #bottons{
+ background-color: white;
+ width: 100px;
+  display: flex;
+}
+  
